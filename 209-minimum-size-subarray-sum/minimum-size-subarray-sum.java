@@ -6,7 +6,7 @@ class Solution {
         int totalsum=0;
         for(int right=0;right<nums.length;right++){
         sum+=nums[right];
-        totalsum+=nums[right];
+      
          while(sum>=target){
             minimum=Math.min(minimum,right-left+1);
             sum-=nums[left];
@@ -14,10 +14,7 @@ class Solution {
          }
         
         }
-        if(totalsum<target){
-            return 0;
-        }
         
-        return minimum;
+        return minimum==Integer.MAX_VALUE?0:minimum;
     }
 }
