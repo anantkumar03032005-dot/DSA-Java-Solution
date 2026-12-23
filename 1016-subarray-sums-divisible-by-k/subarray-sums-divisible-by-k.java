@@ -8,7 +8,7 @@ class Solution {
     for(int i=0;i<nums.length;i++){
         sum+=nums[i];
         int needed =sum%k;
-        if(needed<0){//edge case to handle negative values
+        if(needed<0){
             needed+=k;
         }
         if(map.containsKey(needed)){
