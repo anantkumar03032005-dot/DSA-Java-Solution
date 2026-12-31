@@ -18,8 +18,7 @@ class Solution {
         }
 
         
-
-     return arr;
+    return arr;
         
     }
 }
